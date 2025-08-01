@@ -1,0 +1,53 @@
+#Heading{
+    text-align: center;
+    background-color: #2A0A11;
+    color: white;
+    height: 50px;
+    line-height: 3rem;
+}
+#Content{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:100px;
+}
+.Choice{
+    padding: 5px;
+    margin:3px;
+    gap:3px;
+    
+    
+}
+#img1,#img2,#img3{
+    height:150px;
+    width: 150px;
+    border-radius:50%;
+    object-fit: fill;
+}
+#img1:hover,#img2:hover,#img3:hover{
+     border:solid palevioletred 10px;
+}
+#Score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;/*Produces Gap between elements of the div*/
+}
+#OuterScore{
+    display: flex;
+    justify-content: center;
+
+}
+#Scorecard{
+    height: 50px;
+    width: 200px;
+    background-color: #2A0A11;
+    color: white;
+    text-align: center;
+    align-self: center;
+    line-height: 0.5rem;
+}
+#User,#Comp{
+    size: 50px;
+    font-weight: bold;
+}
